@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Example script outputs
+output.csv
+output_stream.csv
+output_unstructured.csv
+output_llmwhisperer.txt
+output.md
+cropped_page.pdf
+cropped_page*.pdf
+
+# Surya / Marker runtime
+bin/
+*.gguf
+
+# Model and tool caches
+.cache/
+.huggingface/
+
+# IDE and editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
